@@ -1,4 +1,4 @@
-# Welcome to the Battlefield Server Wiki!
+# Welcome!
 
 This wiki aims to preserve and share knowledge about the technical aspects of older Battlefield games, focusing on command line switches and dedicated server setup. Currently under construction.
 
