@@ -4,13 +4,12 @@ Experience the thrill of all-out war as you join massive online battles across l
 
 # Server
 
-A Battlefield 1942 installation includes a dedicated server (BF1942_w32ded.exe) in the game directory. This server can be started without issues on newer operating systems. By directly launching the 'BF1942_w32ded.exe', the 'ServerSettings.con' file is used as the configuration file. This can be edited manually or using the 'DedicatedServer.exe' utility.
+A Battlefield 1942 installation includes a dedicated server (BF1942_w32ded.exe) in the game directory. This server can be started without issues on newer operating systems. By directly launching the 'BF1942_w32ded.exe', the 'ServerSettings.con' file is used as the configuration file. This can be edited manually or using the 'DedicatedServer.exe' utility. There is also a Standalone Server available [here](https://community.pcgamingwiki.com/files/file/1000-battlefield-1942-windows-standalone-server-1619/).
 
 :information_source: You can find the 'ServerSettings.con' file in the following directory within your Battlefield 1942 installation: Mods\bf1942\Settings. Unlike other dedicated servers for Battlefield 2 or Battlefield 2142, multiple profiles are unsupported.
 
 :warning: If the 'ServerSettings.con' file doesn't exist, the dedicated server (BF1942_w32ded.exe) crashes immediately. To recreate the configuration file, use the 'DedicatedServer.exe' utility.
 
-# Client
 
 # Ports
 
