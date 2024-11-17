@@ -6,9 +6,11 @@ Experience the thrill of all-out war as you join massive online battles across l
 
 A Battlefield 1942 installation includes a dedicated server (BF1942_w32ded.exe) in the game directory. This server can be started without issues on newer operating systems. By directly launching the 'BF1942_w32ded.exe', the 'ServerSettings.con' file is used as the configuration file. This can be edited manually or using the 'DedicatedServer.exe' utility.
 
-:information_source: You can find the 'ServerSettings.con' file in the following directory within your Battlefield 1942 installation: Mods\bf1942\Settings.
+:information_source: You can find the 'ServerSettings.con' file in the following directory within your Battlefield 1942 installation: Mods\bf1942\Settings. Unlike other dedicated servers for Battlefield 2 or Battlefield 2142, multiple profiles are unsupported.
 
 :warning: If the 'ServerSettings.con' file doesn't exist, the dedicated server (BF1942_w32ded.exe) crashes immediately. To recreate the configuration file, use the 'DedicatedServer.exe' utility.
+
+# Client
 
 # Ports
 
@@ -110,6 +112,46 @@ For the server to be accessible from the internet, the following ports require f
       <td>game.setServerWelcomeMessage</td>
       <td>0 "" (disabled)<br>0 "line 1"<br>1 "line 2"<br>2 "line 3"<br>3 "line 4"</td>
       <td>Sets the message that players receive when they connect.<br>Enter your message within the quotation marks. Multiple lines possible.</td>
+    </tr>
+    <tr>
+      <td>game.ServerBandwidthChokeLimit</td>
+      <td>0 (disabled)<br>8 (64 Kbps)"<br>16 (128 Kbps)<br>32 (256 Kbps)<br>64 (512 Kbps)<br>128 (1024 Kbps)<br>256 (2048 Kbps)<br>256 (2048 Kbps)<br>512 (8192 Kbps)</td>
+      <td>Sets the bandwidth limit for each player.</td>
+    </tr>
+    <tr>
+      <td>game.ServerMaxAllowedConnectionType</td>
+      <td>CTModem56Kbps (Modem 56 Kbps)<br>CTCable128Kbps (Cable 128 Kbps)<br>CTCable256Kbps (Cable 256 Kbps)<br>CTLanT1 (LAN 1T)</td>
+      <td>Sets the maximum allowed connection type for the server.</td>
+    </tr>
+    <tr>
+      <td>game.serverSpawnTime</td>
+      <td>1 (minimum, 1 second)<br>30 (maximum, 30 seconds)</td>
+      <td>Sets the respawn time after death.</td>
+    </tr>
+    <tr>
+      <td>game.serverGameStartDelay</td>
+      <td>0 (minimum, instantly)<br>100 (maximum, 100 seconds)</td>
+      <td>Sets the delay for the game to be started.</td>
+    </tr>
+    <tr>
+      <td>game.serverTicketRatio</td>
+      <td>10 (minimum, 10%)<br>100 (default, 100%)<br>1000 (maximum, 1000%)</td>
+      <td>Sets the ticket ratio between the two teams.</td>
+    </tr>
+    <tr>
+      <td>game.objectiveAttackerTicketsMod</td>
+      <td>100 (default)</td>
+      <td>Currently unknown.</td>
+    </tr>
+    <tr>
+      <td>game.serverAlliedTeamRatio</td>
+      <td>1 (default)</td>
+      <td>Sets the team ratio for the Allied team.</td>
+    </tr>
+    <tr>
+      <td>game.serverAxisTeamRatio</td>
+      <td>1 (default)</td>
+      <td>Sets the team ratio for the Axis team.</td>
     </tr>
   </tbody>
 </table>
